@@ -1,0 +1,14 @@
+E:\LMS\Domain\bin\Release\net9.0\Domain.deps.json
+E:\LMS\Domain\bin\Release\net9.0\Domain.runtimeconfig.json
+E:\LMS\Domain\bin\Release\net9.0\Domain.dll
+E:\LMS\Domain\bin\Release\net9.0\Domain.pdb
+E:\LMS\Domain\obj\Release\net9.0\Domain.csproj.AssemblyReference.cache
+E:\LMS\Domain\obj\Release\net9.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\LMS\Domain\obj\Release\net9.0\Domain.AssemblyInfoInputs.cache
+E:\LMS\Domain\obj\Release\net9.0\Domain.AssemblyInfo.cs
+E:\LMS\Domain\obj\Release\net9.0\Domain.csproj.CoreCompileInputs.cache
+E:\LMS\Domain\obj\Release\net9.0\Domain.dll
+E:\LMS\Domain\obj\Release\net9.0\refint\Domain.dll
+E:\LMS\Domain\obj\Release\net9.0\Domain.pdb
+E:\LMS\Domain\obj\Release\net9.0\Domain.genruntimeconfig.cache
+E:\LMS\Domain\obj\Release\net9.0\ref\Domain.dll

@@ -1,0 +1,17 @@
+E:\LMS\Repository\bin\Debug\net9.0\Repository.deps.json
+E:\LMS\Repository\bin\Debug\net9.0\Repository.runtimeconfig.json
+E:\LMS\Repository\bin\Debug\net9.0\Repository.dll
+E:\LMS\Repository\bin\Debug\net9.0\Repository.pdb
+E:\LMS\Repository\bin\Debug\net9.0\Domain.dll
+E:\LMS\Repository\bin\Debug\net9.0\Domain.pdb
+E:\LMS\Repository\obj\Debug\net9.0\Repository.csproj.AssemblyReference.cache
+E:\LMS\Repository\obj\Debug\net9.0\Repository.GeneratedMSBuildEditorConfig.editorconfig
+E:\LMS\Repository\obj\Debug\net9.0\Repository.AssemblyInfoInputs.cache
+E:\LMS\Repository\obj\Debug\net9.0\Repository.AssemblyInfo.cs
+E:\LMS\Repository\obj\Debug\net9.0\Repository.csproj.CoreCompileInputs.cache
+E:\LMS\Repository\obj\Debug\net9.0\Repository.csproj.Up2Date
+E:\LMS\Repository\obj\Debug\net9.0\Repository.dll
+E:\LMS\Repository\obj\Debug\net9.0\refint\Repository.dll
+E:\LMS\Repository\obj\Debug\net9.0\Repository.pdb
+E:\LMS\Repository\obj\Debug\net9.0\Repository.genruntimeconfig.cache
+E:\LMS\Repository\obj\Debug\net9.0\ref\Repository.dll

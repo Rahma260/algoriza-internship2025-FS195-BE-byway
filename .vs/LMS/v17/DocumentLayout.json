@@ -1,0 +1,915 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\LMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4CE7CE63-620B-499A-8404-BDF87CD86572}|Repository\\Repository.csproj|e:\\lms\\repository\\migrations\\20251005101442_undodeletetables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CE7CE63-620B-499A-8404-BDF87CD86572}|Repository\\Repository.csproj|solutionrelative:repository\\migrations\\20251005101442_undodeletetables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|e:\\lms\\domain\\helpers\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|solutionrelative:domain\\helpers\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\LMS\\Repository\\Migrations\\20251007223733_CreateDatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Repository\\Migrations\\20251007223733_CreateDatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1974A9-FC76-4CEA-8C15-895C22D66A84}|LMS\\API.csproj|e:\\lms\\lms\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8D1974A9-FC76-4CEA-8C15-895C22D66A84}|LMS\\API.csproj|solutionrelative:lms\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1974A9-FC76-4CEA-8C15-895C22D66A84}|LMS\\API.csproj|e:\\lms\\lms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D1974A9-FC76-4CEA-8C15-895C22D66A84}|LMS\\API.csproj|solutionrelative:lms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\LMS\\Repository\\Migrations\\20251007221614_CreateDatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Repository\\Migrations\\20251007221614_CreateDatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\LMS\\Repository\\Migrations\\20251007212051_CreateDatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Repository\\Migrations\\20251007212051_CreateDatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CE7CE63-620B-499A-8404-BDF87CD86572}|Repository\\Repository.csproj|e:\\lms\\repository\\migrations\\20251005222021_deletedataannotation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CE7CE63-620B-499A-8404-BDF87CD86572}|Repository\\Repository.csproj|solutionrelative:repository\\migrations\\20251005222021_deletedataannotation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED8C7F5-3C17-4176-A927-48A92A9DA52A}|Services\\Services.csproj|e:\\lms\\services\\service\\implementation\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED8C7F5-3C17-4176-A927-48A92A9DA52A}|Services\\Services.csproj|solutionrelative:services\\service\\implementation\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1974A9-FC76-4CEA-8C15-895C22D66A84}|LMS\\API.csproj|e:\\lms\\lms\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D1974A9-FC76-4CEA-8C15-895C22D66A84}|LMS\\API.csproj|solutionrelative:lms\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1974A9-FC76-4CEA-8C15-895C22D66A84}|LMS\\API.csproj|e:\\lms\\lms\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D1974A9-FC76-4CEA-8C15-895C22D66A84}|LMS\\API.csproj|solutionrelative:lms\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|e:\\lms\\domain\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|solutionrelative:domain\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|e:\\lms\\domain\\dto\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|solutionrelative:domain\\dto\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|e:\\lms\\domain\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|solutionrelative:domain\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CE7CE63-620B-499A-8404-BDF87CD86572}|Repository\\Repository.csproj|e:\\lms\\repository\\repositories\\courserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CE7CE63-620B-499A-8404-BDF87CD86572}|Repository\\Repository.csproj|solutionrelative:repository\\repositories\\courserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|e:\\lms\\domain\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|solutionrelative:domain\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|e:\\lms\\domain\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|solutionrelative:domain\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|e:\\lms\\domain\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|solutionrelative:domain\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|e:\\lms\\domain\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|solutionrelative:domain\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|e:\\lms\\domain\\models\\instructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|solutionrelative:domain\\models\\instructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|e:\\lms\\domain\\models\\coursecontent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|solutionrelative:domain\\models\\coursecontent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|e:\\lms\\domain\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|solutionrelative:domain\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|e:\\lms\\domain\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|solutionrelative:domain\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|e:\\lms\\domain\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|e:\\lms\\domain\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|e:\\lms\\domain\\interfaces\\icourserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\icourserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|e:\\lms\\domain\\interfaces\\ibaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\ibaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|e:\\lms\\domain\\helpers\\cloudinarysettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|solutionrelative:domain\\helpers\\cloudinarysettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|e:\\lms\\domain\\dto\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|solutionrelative:domain\\dto\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|e:\\lms\\domain\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|solutionrelative:domain\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|e:\\lms\\domain\\dto\\instructordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|solutionrelative:domain\\dto\\instructordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|e:\\lms\\domain\\dto\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|solutionrelative:domain\\dto\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|e:\\lms\\domain\\dto\\cartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|solutionrelative:domain\\dto\\cartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|e:\\lms\\domain\\dto\\apiresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|solutionrelative:domain\\dto\\apiresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1974A9-FC76-4CEA-8C15-895C22D66A84}|LMS\\API.csproj|e:\\lms\\lms\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D1974A9-FC76-4CEA-8C15-895C22D66A84}|LMS\\API.csproj|solutionrelative:lms\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1974A9-FC76-4CEA-8C15-895C22D66A84}|LMS\\API.csproj|e:\\lms\\lms\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D1974A9-FC76-4CEA-8C15-895C22D66A84}|LMS\\API.csproj|solutionrelative:lms\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D1974A9-FC76-4CEA-8C15-895C22D66A84}|LMS\\API.csproj|e:\\lms\\lms\\controllers\\instructorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D1974A9-FC76-4CEA-8C15-895C22D66A84}|LMS\\API.csproj|solutionrelative:lms\\controllers\\instructorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CE7CE63-620B-499A-8404-BDF87CD86572}|Repository\\Repository.csproj|e:\\lms\\repository\\migrations\\20251001230427_updatedataannotation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CE7CE63-620B-499A-8404-BDF87CD86572}|Repository\\Repository.csproj|solutionrelative:repository\\migrations\\20251001230427_updatedataannotation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\LMS\\Repository\\Migrations\\20251001182733_deleteInstructorFromRoles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Repository\\Migrations\\20251001182733_deleteInstructorFromRoles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|e:\\lms\\domain\\consts\\orderby.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|solutionrelative:domain\\consts\\orderby.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|e:\\lms\\domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{645E0A5B-3A29-4205-B3BE-3029A6B7AF0F}|Domain\\Domain.csproj|solutionrelative:domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\LMS\\Repository\\Migrations\\20250927114610_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Repository\\Migrations\\20250927114610_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\LMS\\Repository\\Migrations\\20250927112514_updateDBContext1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Repository\\Migrations\\20250927112514_updateDBContext1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\LMS\\Repository\\Migrations\\20250926224458_editInstructorModel1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Repository\\Migrations\\20250926224458_editInstructorModel1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\LMS\\Repository\\Migrations\\20250926223813_editInstructorModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Repository\\Migrations\\20250926223813_editInstructorModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CE7CE63-620B-499A-8404-BDF87CD86572}|Repository\\Repository.csproj|e:\\lms\\repository\\migrations\\20251001183829_seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CE7CE63-620B-499A-8404-BDF87CD86572}|Repository\\Repository.csproj|solutionrelative:repository\\migrations\\20251001183829_seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CE7CE63-620B-499A-8404-BDF87CD86572}|Repository\\Repository.csproj|e:\\lms\\repository\\migrations\\20251001183428_createdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CE7CE63-620B-499A-8404-BDF87CD86572}|Repository\\Repository.csproj|solutionrelative:repository\\migrations\\20251001183428_createdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CE7CE63-620B-499A-8404-BDF87CD86572}|Repository\\Repository.csproj|e:\\lms\\repository\\migrations\\20251002132918_updateimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CE7CE63-620B-499A-8404-BDF87CD86572}|Repository\\Repository.csproj|solutionrelative:repository\\migrations\\20251002132918_updateimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CE7CE63-620B-499A-8404-BDF87CD86572}|Repository\\Repository.csproj|e:\\lms\\repository\\migrations\\20251004205639_addcartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CE7CE63-620B-499A-8404-BDF87CD86572}|Repository\\Repository.csproj|solutionrelative:repository\\migrations\\20251004205639_addcartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CE7CE63-620B-499A-8404-BDF87CD86572}|Repository\\Repository.csproj|e:\\lms\\repository\\migrations\\20251004205239_addorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CE7CE63-620B-499A-8404-BDF87CD86572}|Repository\\Repository.csproj|solutionrelative:repository\\migrations\\20251004205239_addorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CE7CE63-620B-499A-8404-BDF87CD86572}|Repository\\Repository.csproj|e:\\lms\\repository\\migrations\\20251005095240_addnavigationproperty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CE7CE63-620B-499A-8404-BDF87CD86572}|Repository\\Repository.csproj|solutionrelative:repository\\migrations\\20251005095240_addnavigationproperty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "E:\\LMS\\Domain\\Helpers\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "Domain\\Helpers\\MappingProfile.cs",
+              "ToolTip": "E:\\LMS\\Domain\\Helpers\\MappingProfile.cs",
+              "RelativeToolTip": "Domain\\Helpers\\MappingProfile.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwB4AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T17:56:44.407Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20251007223733_CreateDatabase.cs",
+              "DocumentMoniker": "E:\\LMS\\Repository\\Migrations\\20251007223733_CreateDatabase.cs",
+              "RelativeDocumentMoniker": "Repository\\Migrations\\20251007223733_CreateDatabase.cs",
+              "ToolTip": "E:\\LMS\\Repository\\Migrations\\20251007223733_CreateDatabase.cs",
+              "RelativeToolTip": "Repository\\Migrations\\20251007223733_CreateDatabase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T22:37:34.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\LMS\\LMS\\Program.cs",
+              "RelativeDocumentMoniker": "LMS\\Program.cs",
+              "ToolTip": "E:\\LMS\\LMS\\Program.cs",
+              "RelativeToolTip": "LMS\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACUAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T12:12:42.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20251005101442_undoDeleteTables.cs",
+              "DocumentMoniker": "E:\\LMS\\Repository\\Migrations\\20251005101442_undoDeleteTables.cs",
+              "RelativeDocumentMoniker": "Repository\\Migrations\\20251005101442_undoDeleteTables.cs",
+              "ToolTip": "E:\\LMS\\Repository\\Migrations\\20251005101442_undoDeleteTables.cs",
+              "RelativeToolTip": "Repository\\Migrations\\20251005101442_undoDeleteTables.cs",
+              "ViewState": "AgIAAKcBAAAAAAAAAAAYwLcBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T10:14:42.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20251007221614_CreateDatabase.cs",
+              "DocumentMoniker": "E:\\LMS\\Repository\\Migrations\\20251007221614_CreateDatabase.cs",
+              "RelativeDocumentMoniker": "Repository\\Migrations\\20251007221614_CreateDatabase.cs",
+              "ToolTip": "E:\\LMS\\Repository\\Migrations\\20251007221614_CreateDatabase.cs",
+              "RelativeToolTip": "Repository\\Migrations\\20251007221614_CreateDatabase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T22:16:14.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\LMS\\LMS\\appsettings.json",
+              "RelativeDocumentMoniker": "LMS\\appsettings.json",
+              "ToolTip": "E:\\LMS\\LMS\\appsettings.json",
+              "RelativeToolTip": "LMS\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-24T12:11:12.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20251007212051_CreateDatabase.cs",
+              "DocumentMoniker": "E:\\LMS\\Repository\\Migrations\\20251007212051_CreateDatabase.cs",
+              "RelativeDocumentMoniker": "Repository\\Migrations\\20251007212051_CreateDatabase.cs",
+              "ToolTip": "E:\\LMS\\Repository\\Migrations\\20251007212051_CreateDatabase.cs",
+              "RelativeToolTip": "Repository\\Migrations\\20251007212051_CreateDatabase.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAABAAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T21:20:52.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20251005222021_deletedataannotation.cs",
+              "DocumentMoniker": "E:\\LMS\\Repository\\Migrations\\20251005222021_deletedataannotation.cs",
+              "RelativeDocumentMoniker": "Repository\\Migrations\\20251005222021_deletedataannotation.cs",
+              "ToolTip": "E:\\LMS\\Repository\\Migrations\\20251005222021_deletedataannotation.cs",
+              "RelativeToolTip": "Repository\\Migrations\\20251005222021_deletedataannotation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T22:20:21.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CourseService.cs",
+              "DocumentMoniker": "E:\\LMS\\Services\\Service\\Implementation\\CourseService.cs",
+              "RelativeDocumentMoniker": "Services\\Service\\Implementation\\CourseService.cs",
+              "ToolTip": "E:\\LMS\\Services\\Service\\Implementation\\CourseService.cs",
+              "RelativeToolTip": "Services\\Service\\Implementation\\CourseService.cs",
+              "ViewState": "AgIAANQAAAAAAAAAAAAAwKEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T19:25:41.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "E:\\LMS\\LMS\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "LMS\\Controllers\\CourseController.cs",
+              "ToolTip": "E:\\LMS\\LMS\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "LMS\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAmwGIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T19:26:21.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Category.cs",
+              "DocumentMoniker": "E:\\LMS\\Domain\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\Category.cs",
+              "ToolTip": "E:\\LMS\\Domain\\Models\\Category.cs",
+              "RelativeToolTip": "Domain\\Models\\Category.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T20:33:02.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CourseDto.cs",
+              "DocumentMoniker": "E:\\LMS\\Domain\\DTO\\CourseDto.cs",
+              "RelativeDocumentMoniker": "Domain\\DTO\\CourseDto.cs",
+              "ToolTip": "E:\\LMS\\Domain\\DTO\\CourseDto.cs",
+              "RelativeToolTip": "Domain\\DTO\\CourseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T19:21:28.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "E:\\LMS\\LMS\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "LMS\\Controllers\\CategoryController.cs",
+              "ToolTip": "E:\\LMS\\LMS\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "LMS\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAswJAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T20:27:36.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Course.cs",
+              "DocumentMoniker": "E:\\LMS\\Domain\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\Course.cs",
+              "ToolTip": "E:\\LMS\\Domain\\Models\\Course.cs",
+              "RelativeToolTip": "Domain\\Models\\Course.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAA0wCoAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T20:18:14.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CourseRepository.cs",
+              "DocumentMoniker": "E:\\LMS\\Repository\\Repositories\\CourseRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Repositories\\CourseRepository.cs",
+              "ToolTip": "E:\\LMS\\Repository\\Repositories\\CourseRepository.cs",
+              "RelativeToolTip": "Repository\\Repositories\\CourseRepository.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAswE4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T19:23:46.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Role.cs",
+              "DocumentMoniker": "E:\\LMS\\Domain\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\Role.cs",
+              "ToolTip": "E:\\LMS\\Domain\\Models\\Role.cs",
+              "RelativeToolTip": "Domain\\Models\\Role.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T12:39:03.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "E:\\LMS\\Domain\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\Payment.cs",
+              "ToolTip": "E:\\LMS\\Domain\\Models\\Payment.cs",
+              "RelativeToolTip": "Domain\\Models\\Payment.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T10:02:33.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "E:\\LMS\\Domain\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\OrderItem.cs",
+              "ToolTip": "E:\\LMS\\Domain\\Models\\OrderItem.cs",
+              "RelativeToolTip": "Domain\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T20:48:19.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Order.cs",
+              "DocumentMoniker": "E:\\LMS\\Domain\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\Order.cs",
+              "ToolTip": "E:\\LMS\\Domain\\Models\\Order.cs",
+              "RelativeToolTip": "Domain\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T09:38:05.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Instructor.cs",
+              "DocumentMoniker": "E:\\LMS\\Domain\\Models\\Instructor.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\Instructor.cs",
+              "ToolTip": "E:\\LMS\\Domain\\Models\\Instructor.cs",
+              "RelativeToolTip": "Domain\\Models\\Instructor.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAUwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T21:42:48.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CourseContent.cs",
+              "DocumentMoniker": "E:\\LMS\\Domain\\Models\\CourseContent.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\CourseContent.cs",
+              "ToolTip": "E:\\LMS\\Domain\\Models\\CourseContent.cs",
+              "RelativeToolTip": "Domain\\Models\\CourseContent.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T20:05:41.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "E:\\LMS\\Domain\\Models\\Cart.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\Cart.cs",
+              "ToolTip": "E:\\LMS\\Domain\\Models\\Cart.cs",
+              "RelativeToolTip": "Domain\\Models\\Cart.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T23:01:47.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "E:\\LMS\\Domain\\Models\\Admin.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\Admin.cs",
+              "ToolTip": "E:\\LMS\\Domain\\Models\\Admin.cs",
+              "RelativeToolTip": "Domain\\Models\\Admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T22:40:56.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "E:\\LMS\\Domain\\Interfaces\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "Domain\\Interfaces\\IUnitOfWork.cs",
+              "ToolTip": "E:\\LMS\\Domain\\Interfaces\\IUnitOfWork.cs",
+              "RelativeToolTip": "Domain\\Interfaces\\IUnitOfWork.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAABIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T11:55:26.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "E:\\LMS\\Domain\\Interfaces\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "Domain\\Interfaces\\IOrderRepository.cs",
+              "ToolTip": "E:\\LMS\\Domain\\Interfaces\\IOrderRepository.cs",
+              "RelativeToolTip": "Domain\\Interfaces\\IOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T20:40:11.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ICourseRepository.cs",
+              "DocumentMoniker": "E:\\LMS\\Domain\\Interfaces\\ICourseRepository.cs",
+              "RelativeDocumentMoniker": "Domain\\Interfaces\\ICourseRepository.cs",
+              "ToolTip": "E:\\LMS\\Domain\\Interfaces\\ICourseRepository.cs",
+              "RelativeToolTip": "Domain\\Interfaces\\ICourseRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAnwBcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T19:22:43.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IBaseRepository.cs",
+              "DocumentMoniker": "E:\\LMS\\Domain\\Interfaces\\IBaseRepository.cs",
+              "RelativeDocumentMoniker": "Domain\\Interfaces\\IBaseRepository.cs",
+              "ToolTip": "E:\\LMS\\Domain\\Interfaces\\IBaseRepository.cs",
+              "RelativeToolTip": "Domain\\Interfaces\\IBaseRepository.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAUwBoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T20:02:21.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CloudinarySettings.cs",
+              "DocumentMoniker": "E:\\LMS\\Domain\\Helpers\\CloudinarySettings.cs",
+              "RelativeDocumentMoniker": "Domain\\Helpers\\CloudinarySettings.cs",
+              "ToolTip": "E:\\LMS\\Domain\\Helpers\\CloudinarySettings.cs",
+              "RelativeToolTip": "Domain\\Helpers\\CloudinarySettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T13:07:38.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "OrderDto.cs",
+              "DocumentMoniker": "E:\\LMS\\Domain\\DTO\\OrderDto.cs",
+              "RelativeDocumentMoniker": "Domain\\DTO\\OrderDto.cs",
+              "ToolTip": "E:\\LMS\\Domain\\DTO\\OrderDto.cs",
+              "RelativeToolTip": "Domain\\DTO\\OrderDto.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAADwvx8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T20:33:30.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "E:\\LMS\\Domain\\DTO\\LoginDto.cs",
+              "RelativeDocumentMoniker": "Domain\\DTO\\LoginDto.cs",
+              "ToolTip": "E:\\LMS\\Domain\\DTO\\LoginDto.cs",
+              "RelativeToolTip": "Domain\\DTO\\LoginDto.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T17:37:47.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "InstructorDto.cs",
+              "DocumentMoniker": "E:\\LMS\\Domain\\DTO\\InstructorDto.cs",
+              "RelativeDocumentMoniker": "Domain\\DTO\\InstructorDto.cs",
+              "ToolTip": "E:\\LMS\\Domain\\DTO\\InstructorDto.cs",
+              "RelativeToolTip": "Domain\\DTO\\InstructorDto.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAuwCwAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T17:55:24.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CategoryDto.cs",
+              "DocumentMoniker": "E:\\LMS\\Domain\\DTO\\CategoryDto.cs",
+              "RelativeDocumentMoniker": "Domain\\DTO\\CategoryDto.cs",
+              "ToolTip": "E:\\LMS\\Domain\\DTO\\CategoryDto.cs",
+              "RelativeToolTip": "Domain\\DTO\\CategoryDto.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwB4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T20:32:07.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CartDto.cs",
+              "DocumentMoniker": "E:\\LMS\\Domain\\DTO\\CartDto.cs",
+              "RelativeDocumentMoniker": "Domain\\DTO\\CartDto.cs",
+              "ToolTip": "E:\\LMS\\Domain\\DTO\\CartDto.cs",
+              "RelativeToolTip": "Domain\\DTO\\CartDto.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA1wBYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T15:06:10.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ApiResponseDto.cs",
+              "DocumentMoniker": "E:\\LMS\\Domain\\DTO\\ApiResponseDto.cs",
+              "RelativeDocumentMoniker": "Domain\\DTO\\ApiResponseDto.cs",
+              "ToolTip": "E:\\LMS\\Domain\\DTO\\ApiResponseDto.cs",
+              "RelativeToolTip": "Domain\\DTO\\ApiResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T20:45:41.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "E:\\LMS\\LMS\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "LMS\\Controllers\\AuthController.cs",
+              "ToolTip": "E:\\LMS\\LMS\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "LMS\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAkwCUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T21:07:07.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "E:\\LMS\\LMS\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "LMS\\Controllers\\OrderController.cs",
+              "ToolTip": "E:\\LMS\\LMS\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "LMS\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAA8BAAAAAAAAAAAAADkBAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T20:44:34.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "InstructorController.cs",
+              "DocumentMoniker": "E:\\LMS\\LMS\\Controllers\\InstructorController.cs",
+              "RelativeDocumentMoniker": "LMS\\Controllers\\InstructorController.cs",
+              "ToolTip": "E:\\LMS\\LMS\\Controllers\\InstructorController.cs",
+              "RelativeToolTip": "LMS\\Controllers\\InstructorController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAUwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T20:09:02.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "20251005095240_addNavigationProperty.cs",
+              "DocumentMoniker": "E:\\LMS\\Repository\\Migrations\\20251005095240_addNavigationProperty.cs",
+              "RelativeDocumentMoniker": "Repository\\Migrations\\20251005095240_addNavigationProperty.cs",
+              "ToolTip": "E:\\LMS\\Repository\\Migrations\\20251005095240_addNavigationProperty.cs",
+              "RelativeToolTip": "Repository\\Migrations\\20251005095240_addNavigationProperty.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T09:52:40.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "20251004205639_addcartitem.cs",
+              "DocumentMoniker": "E:\\LMS\\Repository\\Migrations\\20251004205639_addcartitem.cs",
+              "RelativeDocumentMoniker": "Repository\\Migrations\\20251004205639_addcartitem.cs",
+              "ToolTip": "E:\\LMS\\Repository\\Migrations\\20251004205639_addcartitem.cs",
+              "RelativeToolTip": "Repository\\Migrations\\20251004205639_addcartitem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T20:56:39.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "20251004205239_addOrders.cs",
+              "DocumentMoniker": "E:\\LMS\\Repository\\Migrations\\20251004205239_addOrders.cs",
+              "RelativeDocumentMoniker": "Repository\\Migrations\\20251004205239_addOrders.cs",
+              "ToolTip": "E:\\LMS\\Repository\\Migrations\\20251004205239_addOrders.cs",
+              "RelativeToolTip": "Repository\\Migrations\\20251004205239_addOrders.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T20:52:39.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "20251002132918_updateImage.cs",
+              "DocumentMoniker": "E:\\LMS\\Repository\\Migrations\\20251002132918_updateImage.cs",
+              "RelativeDocumentMoniker": "Repository\\Migrations\\20251002132918_updateImage.cs",
+              "ToolTip": "E:\\LMS\\Repository\\Migrations\\20251002132918_updateImage.cs",
+              "RelativeToolTip": "Repository\\Migrations\\20251002132918_updateImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T13:29:19.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "20251001230427_updateDataAnnotation.cs",
+              "DocumentMoniker": "E:\\LMS\\Repository\\Migrations\\20251001230427_updateDataAnnotation.cs",
+              "RelativeDocumentMoniker": "Repository\\Migrations\\20251001230427_updateDataAnnotation.cs",
+              "ToolTip": "E:\\LMS\\Repository\\Migrations\\20251001230427_updateDataAnnotation.cs",
+              "RelativeToolTip": "Repository\\Migrations\\20251001230427_updateDataAnnotation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T23:04:28.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "20251001183829_seedData.cs",
+              "DocumentMoniker": "E:\\LMS\\Repository\\Migrations\\20251001183829_seedData.cs",
+              "RelativeDocumentMoniker": "Repository\\Migrations\\20251001183829_seedData.cs",
+              "ToolTip": "E:\\LMS\\Repository\\Migrations\\20251001183829_seedData.cs",
+              "RelativeToolTip": "Repository\\Migrations\\20251001183829_seedData.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA+wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T18:38:29.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "20251001183428_createDB.cs",
+              "DocumentMoniker": "E:\\LMS\\Repository\\Migrations\\20251001183428_createDB.cs",
+              "RelativeDocumentMoniker": "Repository\\Migrations\\20251001183428_createDB.cs",
+              "ToolTip": "E:\\LMS\\Repository\\Migrations\\20251001183428_createDB.cs",
+              "RelativeToolTip": "Repository\\Migrations\\20251001183428_createDB.cs",
+              "ViewState": "AgIAAAcCAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T18:34:29.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "20251001182733_deleteInstructorFromRoles.cs",
+              "DocumentMoniker": "E:\\LMS\\Repository\\Migrations\\20251001182733_deleteInstructorFromRoles.cs",
+              "RelativeDocumentMoniker": "Repository\\Migrations\\20251001182733_deleteInstructorFromRoles.cs",
+              "ToolTip": "E:\\LMS\\Repository\\Migrations\\20251001182733_deleteInstructorFromRoles.cs",
+              "RelativeToolTip": "Repository\\Migrations\\20251001182733_deleteInstructorFromRoles.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T18:27:33.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "OrderBy.cs",
+              "DocumentMoniker": "E:\\LMS\\Domain\\Consts\\OrderBy.cs",
+              "RelativeDocumentMoniker": "Domain\\Consts\\OrderBy.cs",
+              "ToolTip": "E:\\LMS\\Domain\\Consts\\OrderBy.cs",
+              "RelativeToolTip": "Domain\\Consts\\OrderBy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T11:20:14.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Domain.csproj",
+              "DocumentMoniker": "E:\\LMS\\Domain\\Domain.csproj",
+              "RelativeDocumentMoniker": "Domain\\Domain.csproj",
+              "ToolTip": "E:\\LMS\\Domain\\Domain.csproj",
+              "RelativeToolTip": "Domain\\Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-30T19:52:57.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "20250927114610_InitialCreate.cs",
+              "DocumentMoniker": "E:\\LMS\\Repository\\Migrations\\20250927114610_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Repository\\Migrations\\20250927114610_InitialCreate.cs",
+              "ToolTip": "E:\\LMS\\Repository\\Migrations\\20250927114610_InitialCreate.cs",
+              "RelativeToolTip": "Repository\\Migrations\\20250927114610_InitialCreate.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T11:46:10.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "20250927112514_updateDBContext1.cs",
+              "DocumentMoniker": "E:\\LMS\\Repository\\Migrations\\20250927112514_updateDBContext1.cs",
+              "RelativeDocumentMoniker": "Repository\\Migrations\\20250927112514_updateDBContext1.cs",
+              "ToolTip": "E:\\LMS\\Repository\\Migrations\\20250927112514_updateDBContext1.cs",
+              "RelativeToolTip": "Repository\\Migrations\\20250927112514_updateDBContext1.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T11:25:14.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "20250926224458_editInstructorModel1.cs",
+              "DocumentMoniker": "E:\\LMS\\Repository\\Migrations\\20250926224458_editInstructorModel1.cs",
+              "RelativeDocumentMoniker": "Repository\\Migrations\\20250926224458_editInstructorModel1.cs",
+              "ToolTip": "E:\\LMS\\Repository\\Migrations\\20250926224458_editInstructorModel1.cs",
+              "RelativeToolTip": "Repository\\Migrations\\20250926224458_editInstructorModel1.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T22:44:58.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "20250926223813_editInstructorModel.cs",
+              "DocumentMoniker": "E:\\LMS\\Repository\\Migrations\\20250926223813_editInstructorModel.cs",
+              "RelativeDocumentMoniker": "Repository\\Migrations\\20250926223813_editInstructorModel.cs",
+              "ToolTip": "E:\\LMS\\Repository\\Migrations\\20250926223813_editInstructorModel.cs",
+              "RelativeToolTip": "Repository\\Migrations\\20250926223813_editInstructorModel.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T22:38:13.406Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 245,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
